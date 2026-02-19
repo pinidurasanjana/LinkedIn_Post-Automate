@@ -1,0 +1,13 @@
+{
+  "name": "linkedin-post-automate",
+  "version": "1.0.0",
+  "description": "Full-stack MERN AI-powered LinkedIn post automation",
+  "private": true,
+  "scripts": {
+    "install:all": "npm install && cd backend && npm install && cd ../frontend && npm install",
+    "dev:backend": "node init && cd backend && npm run dev",
+    "dev:frontend": "node init && cd frontend && npm start",
+    "build:frontend": "node init && cd frontend && npm run build",
+    "start:backend": "node init && cd backend && npm start"
+  }
+}
